@@ -157,7 +157,7 @@ CloudFront. Setup (a one-time bootstrap and three repository variables) is in
 - **"Switch account" is the simple version** — remembered emails for fast
   re-login, not true simultaneous multi-session switching.
 
-## Debugging notes worth knowing
+## Debugging notes worth knowing   
 
 A number of genuinely subtle bugs came up building this, useful to
 understand rather than just work around:
